@@ -1,0 +1,64 @@
+# =========================
+# LangChain / Agents
+# =========================
+langchain
+langchain-core
+langgraph
+
+# =========================
+# LLM Providers
+# =========================
+langchain-groq
+langchain-mistralai
+
+# =========================
+# Research / Web Tools
+# =========================
+langchain-tavily
+beautifulsoup4
+requests
+html5lib
+
+# =========================
+# Backend API
+# =========================
+fastapi
+uvicorn
+
+# =========================
+# Data Handling
+# =========================
+pandas>=2.0.0
+
+# =========================
+# Token Counting / Text Utils
+# =========================
+tiktoken>=0.6.0
+
+# =========================
+# Logging / Debugging
+# =========================
+rich>=13.7.0
+
+# =========================
+# Retry / Robustness
+# =========================
+tenacity>=8.2.0
+
+# =========================
+# Fast JSON Handling
+# =========================
+orjson>=3.9.0
+
+# =========================
+# Typing / Data Validation
+# =========================
+pydantic>=2.5.0
+
+# =========================
+# Environment Variables
+# =========================
+python-dotenv
+
+
+tavily-python
